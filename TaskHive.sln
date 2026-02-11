@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskHive.Api", "TaskHive.Api\TaskHive.Api.csproj", "{9383A91C-F602-DA4A-3900-0DA55C13A4D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9383A91C-F602-DA4A-3900-0DA55C13A4D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9383A91C-F602-DA4A-3900-0DA55C13A4D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9383A91C-F602-DA4A-3900-0DA55C13A4D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9383A91C-F602-DA4A-3900-0DA55C13A4D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9CB19C8-657F-44F1-BA4D-6F2EB9B5F06A}
+	EndGlobalSection
+EndGlobal

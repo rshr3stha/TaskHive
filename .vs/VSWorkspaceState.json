@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\taskhive-client",
+    "\\taskhive-client\\src",
+    "\\TaskHive.Api",
+    "\\TaskHive.Api\\Controllers",
+    "\\TaskHive.Api\\Data",
+    "\\TaskHive.Api\\Models",
+    "\\TaskHive.Api\\obj"
+  ],
+  "SelectedNode": "\\taskhive-client\\src\\App.tsx",
+  "PreviewInSolutionExplorer": false
+}

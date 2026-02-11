@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskHive.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+304dbc9f9a851cf768e692feb6581c49de0c7222")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskHive.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskHive.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
